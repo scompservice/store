@@ -86,6 +86,18 @@
                     "Ehtiyyat hissələri və aksesuarlar": ["Bütün ehtiyyat hissələri və aksesuarlar"]
                 }
             },
+			"Alətlər və avadanlıqlar": {
+				icon: "fa-tools",
+				sub: {
+					"Lehimləmə alətləri və aksesuarları": [
+						"Lehimləmə dəmirləri",
+						"Lehimləmə stansiyaları",
+						"Lehimləmə ucluqları",
+						"Lehimləmə aksesuarları",
+						"Digər lehimləmə alətləri"
+					]
+				}
+			},
             "Xidmətlər və biznes": {
                 icon: "fa-briefcase",
                 sub: {
