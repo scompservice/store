@@ -72,7 +72,7 @@
                     "Ofis avadanlığı və istehlak materialları": ["İstehlak və aksesuarlar", "Zəmanət və servis etiketləri", "Digər"],
 					"Smart saat ve qolbaqlar": ["Smart saatlar", "Fitnes qolbaqları", "Aksesuarlar"],
                     "Telefonlar": ["Telefon aksesuarları və təmir alətləri", "OTG (On-The-Go) adapterləri"],
-                    "Şəbəkə və server avadanlığı": ["Routerlər", "Şəbəkə adapterləri", "Şəbəkə avadanlığı aksesuarları", "Digər"]
+                    "Şəbəkə və server avadanlığı": ["Kommutatorlar", "Routerlər", "Şəbəkə adapterləri", "Şəbəkə avadanlığı aksesuarları", "Digər"]
                 }
             },
             "Hobbi və asudə": {
