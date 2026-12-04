@@ -102,7 +102,7 @@
             "Xidmətlər və biznes": {
                 icon: "fa-briefcase",
                 sub: {
-					"Təhlükəsizlik sistemləri": ["Siqnalizasiya sistemləri"],
+					"Təhlükəsizlik sistemləri": ["Siqnalizasiya sistemləri", "Kamera aksesuarları"],
                     "IT, internet, telekom": ["Bütün IT, internet və telekom xidmətləri"]
                 }
             }
