@@ -30,7 +30,7 @@
                 icon: "fa-house",
                 sub: {
                     "Təmir və tikinti": ["Elektrik yuvası və aksesuarları", "Elektrikli alətlər", "Əl alətləri", "Digər"],
-                    "Məişət texnikası": ["Tozsoranlar", "Digər"],
+                    "Məişət texnikası": ["Tozsoranlar", "Ventilyatorlar və hava üfürücülər", "Digər"],
                     "Bağ və bostan": ["Qaz balonları", "Su üçün test cihazları", "Digər"],
                     "Ev təsərrüfatı malları": ["Digər"]
                 }
