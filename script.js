@@ -96,6 +96,12 @@
 						"Lehimləmə ucluqları",
 						"Lehimləmə aksesuarları",
 						"Digər lehimləmə alətləri"
+					],
+					"Ölçü cihazları və testerlər": [
+						"Multimetrlər",
+						"Elektron komponent testerləri",
+						"Ölçü cihazları aksesuarları",
+						"Digər ölçü cihazları və testerlər"
 					]
 				}
 			},
